@@ -38,7 +38,7 @@ class Donation extends Model {
 	protected $dates = ['added_at'];
 	protected $fillable = ['added_at', 'zapier_guid', 'amount', 'currency', 'amount_eur'];
 
-	const DESIRED_AMOUNT = 9;
+	const DESIRED_AMOUNT = 13;
 
 	public static function lastMonthAmountEur() {
 		$last_month = date_create(date('Y-m-d') . ' first day of last month');
